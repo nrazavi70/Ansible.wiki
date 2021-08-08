@@ -1,3 +1,4 @@
+***
 ## Windows Agent Installation
 1. First you have to download the agent from here. Note that version of Zabbix agent must be matching its server. In Rashin the server's version is 5.0.5 .
 2. After unzipping the package you have to edit the config file located at conf directory. In order to config it you have to do the following:  
@@ -28,3 +29,4 @@ sudo apt-get install zabbix-agent
 ```
 systemctl restart zabbix-agent.service
 ```
+***
