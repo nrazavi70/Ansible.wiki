@@ -8,6 +8,7 @@
 ```
 zabbix_agentd.exe -i -c zabbix_agentd.conf
 ```
+***
 ## Linux Agent Installation
 1. First you have to download and install zabbix repository, you do this by entering the following command:
 ```
